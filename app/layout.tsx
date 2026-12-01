@@ -13,7 +13,10 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://learning-platform-sweat-is-free.vercel.app"),
+  // The live domain, not the Vercel preview host. Open Graph images and
+  // canonical links resolve against this, so a stale value sends every shared
+  // link and social preview to the wrong hostname.
+  metadataBase: new URL("https://thriamvos.app"),
   title: "Thríamvos",
   description:
     "Training readiness and recovery, computed from your Strava history and your own daily readings.",
